@@ -9,9 +9,9 @@ export default function CalendarGrid() {
   const [selectedActivity, setSelectedActivity] = useState<Activity | null>(null);
 
   return (
-    <div className="w-full flex-grow flex flex-col overflow-hidden">
+    <div className="w-full flex-grow flex flex-col overflow-y-auto md:overflow-hidden lg:overflow-hidden custom-scrollbar">
       {/* 7-Column Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-7 border-y border-[#1A1208] bg-white/30 flex-grow">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-7 border-y border-[#1A1208] bg-white/30 min-h-min md:flex-grow">
         {activitiesData.map((day, index) => (
           <DayCell 
             key={day.dayName} 
