@@ -51,5 +51,5 @@ Este proyecto está listo para ser desplegado en Vercel de forma automática al 
 
 ---
 **Proyecto de:** Haniel Cruz · 21-0781  
-**Materia:** Educación Constitucional UNB306  
+**Materia:** COMUNICACIÓN INTERCULTURAL  
 **Ubicación:** SDQ 2026

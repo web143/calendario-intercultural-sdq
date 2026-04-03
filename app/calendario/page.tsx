@@ -68,7 +68,7 @@ export default function CalendarioPage() {
             Haniel Cruz · 21-0781
           </p>
           <p className="text-xs font-dm-sans text-[#1A1208]/50 uppercase tracking-widest">
-            Educación Constitucional UNB306
+            COMUNICACIÓN INTERCULTURAL
           </p>
         </div>
         
