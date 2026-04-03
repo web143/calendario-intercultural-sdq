@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Calendario Intercultural - Santo Domingo 🇩🇴
 
-## Getting Started
+Este es un proyecto de calendario semanal interactivo que destaca actividades interculturales en la ciudad de Santo Domingo, República Dominicana. Diseñado con una estética de póster editorial, el proyecto busca promover la riqueza cultural y las tradiciones locales.
 
-First, run the development server:
+## Características
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- 📅 **Calendario Semanal**: Grid de 7 días (Dic 28 - Ene 3) con actividades seleccionadas.
+- ✨ **Estética Premium**: Diseño editorial con tipografía Bebas Neue y DM Sans.
+- 🎨 **Paleta de Colores**: Crema (`#F2EDE3`), Naranja (`#E8420F`) y Oscuro (`#1A1208`).
+- 🎬 **Animaciones Fluidas**: Efectos de cascada y transiciones suaves con Framer Motion.
+- 📱 **Responsive**: Optimizado para dispositivos móviles y escritorio.
+- 🖨️ **Optimizado para Impresión**: Estilos específicos para generar copias físicas del calendario.
+- 🔍 **Detalles Interactivos**: Modales informativos para cada actividad.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Stack Tecnológico
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- [Next.js 15+](https://nextjs.org/) (App Router)
+- [React 19](https://reactjs.org/)
+- [Tailwind CSS 4](https://tailwindcss.com/)
+- [Framer Motion](https://www.framer.com/motion/)
+- [Lucide React Icons](https://lucide.dev/)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Instalación y Desarrollo Local
 
-## Learn More
+1. Clona el repositorio:
+   ```bash
+   git clone <url-del-repo>
+   cd calendario-intercultural-sdq
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. Instala las dependencias:
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. Inicia el servidor de desarrollo:
+   ```bash
+   npm run dev
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
 
-## Deploy on Vercel
+## Despliegue en Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Este proyecto está listo para ser desplegado en Vercel de forma automática al conectar el repositorio.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Sube tu código a GitHub.
+2. En Vercel, selecciona "Add New Project" y conecta tu repositorio.
+3. Vercel detectará automáticamente la configuración de Next.js.
+4. ¡Listo! Tu calendario estará en línea.
+
+---
+**Proyecto de:** Haniel Cruz · 21-0781  
+**Materia:** Educación Constitucional UNB306  
+**Ubicación:** SDQ 2026
